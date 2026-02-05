@@ -31,6 +31,7 @@ section {
   width: 240px;
   display: flex;
   flex-direction: column;
+  flex: auto;
 }
 .title {
   background-color: #783F27;
@@ -44,4 +45,7 @@ section {
   width: 100%;
   text-align: center;
   margin-top: auto;
+}
+.photo {
+  order: -1;
 }
